@@ -7,4 +7,13 @@
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1167866922]
 
 [node name="Slingshot" parent="." unique_id=1350505642 instance=ExtResource("1_avv2o")]
-position = Vector2(-214, 0)
+position = Vector2(-331, -189)
+
+[node name="Slingshot4" parent="." unique_id=2074136925 instance=ExtResource("1_avv2o")]
+position = Vector2(-322, 185)
+
+[node name="Slingshot2" parent="." unique_id=1861002105 instance=ExtResource("1_avv2o")]
+position = Vector2(348, 210)
+
+[node name="Slingshot3" parent="." unique_id=1782581021 instance=ExtResource("1_avv2o")]
+position = Vector2(331, -192)
