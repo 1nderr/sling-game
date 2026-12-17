@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://dkxhth4tft48k"]
+
+[ext_resource type="PackedScene" uid="uid://um5gci1wpdy4" path="res://src/gameplay/slingshot/slingshot.tscn" id="1_avv2o"]
+
+[node name="Main" type="Node2D" unique_id=927343002]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1167866922]
+
+[node name="Slingshot" parent="." unique_id=1350505642 instance=ExtResource("1_avv2o")]
+position = Vector2(-214, 0)

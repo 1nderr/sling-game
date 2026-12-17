@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://um5gci1wpdy4"]
+
+[ext_resource type="Script" uid="uid://cnmn1p87h668r" path="res://src/gameplay/slingshot/slingshot.gd" id="1_6hj2a"]
+[ext_resource type="Texture2D" uid="uid://bubbsm4706bxe" path="res://icon.svg" id="2_rmeju"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sn2t0"]
+size = Vector2(128, 128)
+
+[node name="Slingshot" type="Node2D" unique_id=1350505642 node_paths=PackedStringArray("sling", "mouse_area", "connecting_line")]
+script = ExtResource("1_6hj2a")
+sling = NodePath("Sling")
+mouse_area = NodePath("MouseArea")
+connecting_line = NodePath("ConnectingLine")
+
+[node name="Base" type="Sprite2D" parent="." unique_id=1969182130]
+z_index = 1
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("2_rmeju")
+
+[node name="Sling" type="Sprite2D" parent="." unique_id=1245846556]
+z_index = 2
+texture = ExtResource("2_rmeju")
+
+[node name="ConnectingLine" type="Line2D" parent="." unique_id=1836989535]
+
+[node name="MouseArea" type="Area2D" parent="." unique_id=1793267249]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MouseArea" unique_id=1965521201]
+shape = SubResource("RectangleShape2D_sn2t0")
