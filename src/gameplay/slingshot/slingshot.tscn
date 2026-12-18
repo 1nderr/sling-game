@@ -9,7 +9,7 @@ size = Vector2(128, 128)
 [node name="Slingshot" type="Node2D" unique_id=1350505642 node_paths=PackedStringArray("sling", "mouse_area", "connecting_line")]
 script = ExtResource("1_6hj2a")
 sling = NodePath("Sling")
-mouse_area = NodePath("MouseArea")
+mouse_area = NodePath("Sling/MouseArea")
 connecting_line = NodePath("ConnectingLine")
 
 [node name="Base" type="Sprite2D" parent="." unique_id=1969182130]
@@ -21,9 +21,10 @@ texture = ExtResource("2_rmeju")
 z_index = 2
 texture = ExtResource("2_rmeju")
 
-[node name="ConnectingLine" type="Line2D" parent="." unique_id=1836989535]
+[node name="MouseArea" type="Area2D" parent="Sling" unique_id=1793267249]
+collision_layer = 2
 
-[node name="MouseArea" type="Area2D" parent="." unique_id=1793267249]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="MouseArea" unique_id=1965521201]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Sling/MouseArea" unique_id=1965521201]
 shape = SubResource("RectangleShape2D_sn2t0")
+
+[node name="ConnectingLine" type="Line2D" parent="." unique_id=1836989535]
