@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://3ua8dugy7xa0"]
+
+[ext_resource type="Script" uid="uid://dvmp8vqvdu7q8" path="res://src/gameplay/jumping-ball/jumping-ball.gd" id="1_88uk1"]
+[ext_resource type="Texture2D" uid="uid://bubbsm4706bxe" path="res://icon.svg" id="2_lnwnt"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_215gw"]
+size = Vector2(128, 128)
+
+[node name="JumpingBall" type="CharacterBody2D" unique_id=1265902161 node_paths=PackedStringArray("sling", "connecting_line")]
+collision_layer = 0
+collision_mask = 0
+script = ExtResource("1_88uk1")
+sling = NodePath("Sling")
+connecting_line = NodePath("ConnectingLine")
+
+[node name="Sling" type="Sprite2D" parent="." unique_id=1969182130]
+z_index = 1
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("2_lnwnt")
+
+[node name="Character" type="Sprite2D" parent="." unique_id=1245846556]
+modulate = Color(1.0685027e-05, 0.8816576, 3.85046e-07, 1)
+z_index = 2
+texture = ExtResource("2_lnwnt")
+
+[node name="ConnectingLine" type="Line2D" parent="." unique_id=1836989535]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=541392793]
+shape = SubResource("RectangleShape2D_215gw")
+debug_color = Color(0.9965469, 0, 0.1934559, 0.41960785)

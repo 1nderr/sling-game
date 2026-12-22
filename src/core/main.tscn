@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://um5gci1wpdy4" path="res://src/gameplay/slingshot/slingshot.tscn" id="1_avv2o"]
 [ext_resource type="PackedScene" uid="uid://b1ekhwmxbyxwt" path="res://src/gameplay/ball/ball.tscn" id="2_ukt3u"]
+[ext_resource type="PackedScene" uid="uid://3ua8dugy7xa0" path="res://src/gameplay/jumping-ball/jumping-ball.tscn" id="3_ivtyw"]
 
 [node name="Main" type="Node2D" unique_id=927343002]
 
@@ -24,3 +25,6 @@ position = Vector2(-873, 454)
 
 [node name="Slingshot5" parent="." unique_id=1491644649 instance=ExtResource("1_avv2o")]
 position = Vector2(983, 432)
+
+[node name="JumpingBall" parent="." unique_id=691428403 instance=ExtResource("3_ivtyw")]
+position = Vector2(-737, -55)
